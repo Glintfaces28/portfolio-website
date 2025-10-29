@@ -1,0 +1,29 @@
+/* Global page spacing */
+.main-wrap {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+/* Button animation: subtle scale and shadow */
+.btn-animate {
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+.btn-animate:active {
+  transform: scale(0.97);
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+.btn-animate:hover {
+  transform: translateY(-1px);
+}
+
+/* Big page titles with icon */
+.page-title i {
+  margin-right: 0.5rem;
+}
+
+.hover-opacity:hover {
+  opacity: 0.6;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+
