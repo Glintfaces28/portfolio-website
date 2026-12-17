@@ -17,6 +17,4 @@ If you are developing a production application, we recommend using TypeScript wi
 
 
 ## About this project
-My personal portfolio, built with React and Vite. Developed in Ubuntu (WSL) with Git
-
- 
+My personal portfolio, built with React and Vite. Developed in Ubuntu (WSL) with Git.
